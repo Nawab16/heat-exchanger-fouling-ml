@@ -1,0 +1,157 @@
+{
+  "rows": 10000,
+  "columns": 13,
+  "missing_values_by_column": {
+    "Timestamp": 0,
+    "Operating_Hours": 0,
+    "Hot_Inlet_Temp": 0,
+    "Hot_Outlet_Temp": 0,
+    "Cold_Inlet_Temp": 0,
+    "Cold_Outlet_Temp": 0,
+    "Mass_Flow_Rate": 0,
+    "Pressure_Drop_kPa": 0,
+    "Fouling_Resistance": 0,
+    "Overall_U": 0,
+    "Heat_Duty_kW": 0,
+    "Effectiveness": 0,
+    "Maintenance_Required": 0
+  },
+  "duplicate_rows": 0,
+  "data_types": {
+    "Timestamp": "object",
+    "Operating_Hours": "int64",
+    "Hot_Inlet_Temp": "float64",
+    "Hot_Outlet_Temp": "float64",
+    "Cold_Inlet_Temp": "float64",
+    "Cold_Outlet_Temp": "float64",
+    "Mass_Flow_Rate": "float64",
+    "Pressure_Drop_kPa": "float64",
+    "Fouling_Resistance": "float64",
+    "Overall_U": "float64",
+    "Heat_Duty_kW": "float64",
+    "Effectiveness": "float64",
+    "Maintenance_Required": "int64"
+  },
+  "descriptive_statistics": {
+    "Operating_Hours": {
+      "count": 10000.0,
+      "mean": 2499.5,
+      "std": 1443.447818,
+      "min": 0.0,
+      "25%": 1249.75,
+      "50%": 2499.5,
+      "75%": 3749.25,
+      "max": 4999.0
+    },
+    "Hot_Inlet_Temp": {
+      "count": 10000.0,
+      "mean": 180.029976,
+      "std": 1.995354,
+      "min": 173.517465,
+      "25%": 178.685387,
+      "50%": 180.04216,
+      "75%": 181.373063,
+      "max": 187.852475
+    },
+    "Hot_Outlet_Temp": {
+      "count": 10000.0,
+      "mean": 69.358471,
+      "std": 7.752334,
+      "min": 52.467093,
+      "25%": 62.729172,
+      "50%": 69.365137,
+      "75%": 76.00732,
+      "max": 86.05809
+    },
+    "Cold_Inlet_Temp": {
+      "count": 10000.0,
+      "mean": 29.980085,
+      "std": 1.50886,
+      "min": 24.1164,
+      "25%": 28.970307,
+      "50%": 29.981607,
+      "75%": 30.980901,
+      "max": 35.461381
+    },
+    "Cold_Outlet_Temp": {
+      "count": 10000.0,
+      "mean": 109.670472,
+      "std": 5.676314,
+      "min": 96.562202,
+      "25%": 104.850146,
+      "50%": 109.75475,
+      "75%": 114.492696,
+      "max": 123.162993
+    },
+    "Mass_Flow_Rate": {
+      "count": 10000.0,
+      "mean": 44.970591,
+      "std": 1.963047,
+      "min": 38.0,
+      "25%": 43.6701,
+      "50%": 44.966995,
+      "75%": 46.323864,
+      "max": 52.0
+    },
+    "Pressure_Drop_kPa": {
+      "count": 10000.0,
+      "mean": 58.982732,
+      "std": 8.692578,
+      "min": 41.804551,
+      "25%": 51.511347,
+      "50%": 58.999878,
+      "75%": 66.46559,
+      "max": 75.673561
+    },
+    "Fouling_Resistance": {
+      "count": 10000.0,
+      "mean": 0.000175,
+      "std": 7.2e-05,
+      "min": 5e-05,
+      "25%": 0.000112,
+      "50%": 0.000175,
+      "75%": 0.000238,
+      "max": 0.000305
+    },
+    "Overall_U": {
+      "count": 10000.0,
+      "mean": 575.109924,
+      "std": 72.325102,
+      "min": 437.519839,
+      "25%": 512.353687,
+      "50%": 575.034742,
+      "75%": 637.520624,
+      "max": 711.347392
+    },
+    "Heat_Duty_kW": {
+      "count": 10000.0,
+      "mean": 20784.713586,
+      "std": 1738.508801,
+      "min": 15297.882943,
+      "25%": 19485.273097,
+      "50%": 20751.7416,
+      "75%": 22052.967606,
+      "max": 26454.100654
+    },
+    "Effectiveness": {
+      "count": 10000.0,
+      "mean": 73.747618,
+      "std": 5.090884,
+      "min": 63.96339,
+      "25%": 69.319597,
+      "50%": 73.762179,
+      "75%": 78.15766,
+      "max": 83.716647
+    },
+    "Maintenance_Required": {
+      "count": 10000.0,
+      "mean": 0.3194,
+      "std": 0.466267,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0
+    }
+  }
+}

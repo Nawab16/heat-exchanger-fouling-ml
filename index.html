@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Machine learning dashboard for shell-and-tube heat exchanger fouling resistance prediction.">
+  <title>ThermoSense | Fouling Resistance Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">T</span><span>Thermo<span class="brand-light">Sense</span><small>PROCESS INTELLIGENCE</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <a class="nav active" href="#overview"><span>▦</span> Overview</a>
+      <a class="nav" href="#predict"><span>⌁</span> Fouling prediction</a>
+      <a class="nav" href="#model"><span>◫</span> Model insights</a>
+      <div class="side-bottom"><div class="status-dot"></div><span>Prediction service</span><b id="api-status">Checking</b></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">HEAT EXCHANGER MONITORING</div><h1>Fouling resistance intelligence</h1><p>Estimate thermal fouling from operating conditions.</p></div><div class="top-pill"><span class="live-dot"></span> ML WORKSPACE</div></header>
+
+      <section id="overview" class="stats">
+        <article class="stat-card"><div class="stat-head">DATASET RECORDS <span>↗</span></div><div class="stat-value" id="records">10,000</div><div class="stat-foot">Supplied cleaned dataset</div></article>
+        <article class="stat-card"><div class="stat-head">SELECTED MODEL <span>◈</span></div><div class="stat-value model-value" id="selected-model">Loading…</div><div class="stat-foot">Selected using validation RMSE</div></article>
+        <article class="stat-card"><div class="stat-head">TEST R² <span>⌁</span></div><div class="stat-value" id="r2">—</div><div class="stat-foot">Held-out chronological test set</div></article>
+        <article class="stat-card"><div class="stat-head">TEST RMSE <span>⌖</span></div><div class="stat-value" id="rmse">—</div><div class="stat-foot">m²·K/W</div></article>
+      </section>
+
+      <section id="predict" class="panel prediction-panel">
+        <div class="section-heading"><div><div class="eyebrow">LIVE ESTIMATION</div><h2>Predict fouling resistance</h2><p>Enter the current heat exchanger operating conditions.</p></div><span class="model-chip" id="model-chip">Model loading</span></div>
+        <form id="prediction-form">
+          <div class="form-grid">
+            <label>Operating hours <span>h</span><input type="number" name="Operating_Hours" value="2500" min="0" step="any" required></label>
+            <label>Hot inlet temperature <span>°C</span><input type="number" name="Hot_Inlet_Temp" value="180" step="any" required></label>
+            <label>Hot outlet temperature <span>°C</span><input type="number" name="Hot_Outlet_Temp" value="69" step="any" required></label>
+            <label>Cold inlet temperature <span>°C</span><input type="number" name="Cold_Inlet_Temp" value="30" step="any" required></label>
+            <label>Cold outlet temperature <span>°C</span><input type="number" name="Cold_Outlet_Temp" value="110" step="any" required></label>
+            <label>Mass flow rate <span>kg/s</span><input type="number" name="Mass_Flow_Rate" value="45" step="any" required></label>
+            <label>Pressure drop <span>kPa</span><input type="number" name="Pressure_Drop_kPa" value="59" step="any" required></label>
+          </div>
+          <div class="form-actions"><p>All seven inputs are required. Values should use the units shown.</p><button type="submit" id="predict-btn">Run prediction <span>→</span></button></div>
+        </form>
+        <div id="prediction-result" class="result hidden" aria-live="polite">
+          <div><div class="eyebrow">ESTIMATED FOULING RESISTANCE</div><div class="result-number" id="prediction-value">—</div><div class="result-unit">m²·K/W</div></div>
+          <div class="result-note"><b>Model estimate</b><p id="prediction-note"></p></div>
+        </div>
+        <div id="error-message" class="error hidden"></div>
+      </section>
+
+      <section id="model" class="lower-grid">
+        <article class="panel"><div class="section-heading"><div><div class="eyebrow">MODEL VALIDATION</div><h2>Candidate comparison</h2><p>Performance on the validation partition.</p></div></div><div class="table-wrap"><table><thead><tr><th>MODEL</th><th>MAE</th><th>RMSE</th><th>R²</th></tr></thead><tbody id="comparison-body"><tr><td colspan="4">Loading model metrics…</td></tr></tbody></table></div></article>
+        <article class="panel"><div class="section-heading"><div><div class="eyebrow">MODEL EXPLANATION</div><h2>Feature importance</h2><p>Permutation importance on held-out test data.</p></div></div><div id="importance-list" class="importance-list">Loading feature insights…</div></article>
+      </section>
+
+      <section class="notice"><span class="notice-icon">i</span><div><b>Engineering use and limitations</b><p>This prototype supports analysis and learning; it does not replace inspection, sensor validation or engineering judgment. The dataset contains one mass-flow-rate field rather than separate hot- and cold-side flow rates. Predictions should not be treated as validated real-plant operating limits.</p></div></section>
+      <footer>THERMOSENSE <span>Machine Learning Project · Shell-and-Tube Heat Exchanger</span></footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

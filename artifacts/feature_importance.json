@@ -1,0 +1,30 @@
+[
+  {
+    "feature": "Operating_Hours",
+    "importance": 2.018629968512392e-05
+  },
+  {
+    "feature": "Pressure_Drop_kPa",
+    "importance": 9.296990749017043e-07
+  },
+  {
+    "feature": "Hot_Outlet_Temp",
+    "importance": 1.634344915080741e-07
+  },
+  {
+    "feature": "Cold_Outlet_Temp",
+    "importance": 1.1197910489699165e-07
+  },
+  {
+    "feature": "Hot_Inlet_Temp",
+    "importance": 3.5881306259629734e-09
+  },
+  {
+    "feature": "Cold_Inlet_Temp",
+    "importance": 3.550497080585555e-10
+  },
+  {
+    "feature": "Mass_Flow_Rate",
+    "importance": 0.0
+  }
+]

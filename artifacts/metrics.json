@@ -1,0 +1,81 @@
+{
+  "selected_model": "Linear Regression",
+  "validation_comparison": [
+    {
+      "model": "Linear Regression",
+      "MAE": 1.521392358519621e-06,
+      "RMSE": 1.936523377293167e-06,
+      "R2": 0.992035838535296
+    },
+    {
+      "model": "Decision Tree",
+      "MAE": 1.7398417915925859e-06,
+      "RMSE": 2.2019322128730026e-06,
+      "R2": 0.9897031957137563
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 1.6131150586496332e-06,
+      "RMSE": 2.037249305451339e-06,
+      "R2": 0.9911857995071973
+    }
+  ],
+  "test_metrics": {
+    "MAE": 1.5045829227784144e-06,
+    "RMSE": 1.8665354254000974e-06,
+    "R2": 0.992625261084556
+  },
+  "feature_importance": [
+    {
+      "feature": "Operating_Hours",
+      "importance": 2.018629968512392e-05
+    },
+    {
+      "feature": "Pressure_Drop_kPa",
+      "importance": 9.296990749017043e-07
+    },
+    {
+      "feature": "Hot_Outlet_Temp",
+      "importance": 1.634344915080741e-07
+    },
+    {
+      "feature": "Cold_Outlet_Temp",
+      "importance": 1.1197910489699165e-07
+    },
+    {
+      "feature": "Hot_Inlet_Temp",
+      "importance": 3.5881306259629734e-09
+    },
+    {
+      "feature": "Cold_Inlet_Temp",
+      "importance": 3.550497080585555e-10
+    },
+    {
+      "feature": "Mass_Flow_Rate",
+      "importance": 0.0
+    }
+  ],
+  "dataset": {
+    "rows": 10000,
+    "columns": 13,
+    "features": [
+      "Operating_Hours",
+      "Hot_Inlet_Temp",
+      "Hot_Outlet_Temp",
+      "Cold_Inlet_Temp",
+      "Cold_Outlet_Temp",
+      "Mass_Flow_Rate",
+      "Pressure_Drop_kPa"
+    ],
+    "target": "Fouling_Resistance",
+    "train_rows": 7000,
+    "validation_rows": 1500,
+    "test_rows": 1500
+  },
+  "notes": [
+    "Chronological 70/15/15 split to respect the time-ordered records.",
+    "Overall_U, Heat_Duty_kW, Effectiveness and Maintenance_Required were excluded to reduce target leakage risk.",
+    "Dataset has one Mass_Flow_Rate field, not separate hot- and cold-side flow rates.",
+    "Model results are specific to the supplied dataset and do not establish real-plant validity."
+  ]
+}
